@@ -1,0 +1,173 @@
+/* --- Estilos Generales y Reset --- */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h3 {
+    color: #2c3e50;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #e0e0e0;
+    margin: 30px 0;
+}
+
+/* --- Barra de Navegación --- */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    background-color: #34495e;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-link {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: #4a627a;
+}
+
+.logout-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #c0392b;
+}
+
+/* --- Formularios --- */
+.form-container {
+    background-color: #ecf0f1;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #bdc3c7;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* --- Botones --- */
+.btn {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+.btn-add { background-color: #27ae60; }
+.btn-add:hover { background-color: #229954; }
+
+.btn-review { background-color: #f39c12; }
+.btn-review:hover { background-color: #e67e22; }
+
+.btn-library { background-color: #8e44ad; }
+.btn-library:hover { background-color: #7d3c98; }
+
+.btn-remove { background-color: #e74c3c; }
+.btn-remove:hover { background-color: #c0392b; }
+
+/* --- Tarjetas de Juegos y Biblioteca --- */
+.game-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #fdfdfd;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.game-card:hover {
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    transform: translateY(-3px);
+}
+
+.game-card h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+}
+
+.game-card p {
+    color: #555;
+    font-style: italic;
+}
+
+/* --- Reseñas --- */
+.reviews-list {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.reviews-list p {
+    background-color: #f9f9f9;
+    border-left: 3px solid #3498db;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 0 4px 4px 0;
+}
+
+.review-input {
+    margin-right: 10px;
+    min-width: 300px;
+}
